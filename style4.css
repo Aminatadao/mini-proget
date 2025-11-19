@@ -1,0 +1,69 @@
+h1{
+  text-align: center;
+  padding: 20px;;
+  margin: auto;
+ 
+
+}
+
+#jeu{
+
+    padding: 20px;;
+    margin: auto;
+    justify-content: center;
+    text-align: center;
+    
+    
+
+
+}
+
+#formul{
+
+padding: 20px;
+margin: auto;
+justify-content: center;
+text-align: center;
+
+
+
+}
+
+#jeu p{
+
+    padding: 20px;
+    margin: auto;
+}
+
+body{
+
+    font-family: 'Courier New', Courier, monospace;
+    background-color: rgb(226, 194, 183);
+    
+}
+
+#envoyer{
+
+    margin: 20px;
+    padding: 0;
+    text-align: center;
+}
+
+#formul form{
+
+    padding: 20px;
+    margin: auto;
+    width: 100px;
+    
+    
+}
+#jeu p{
+
+    color: rgb(177, 44, 71);
+}
+
+#msg{
+
+    color: rgb(177, 44, 71);
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
